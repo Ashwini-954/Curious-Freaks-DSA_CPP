@@ -1,0 +1,16 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+
+int main() {
+    // Write C++ code here
+    int x,Result;
+    cout << "Enter the values of x : ";
+    cin>>x;
+    for(int i=x;i<=1000;i+=x)
+    {
+              cout<<i<<endl;
+         }
+
+    return 0;
+}

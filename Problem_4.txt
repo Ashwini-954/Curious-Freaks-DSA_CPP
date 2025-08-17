@@ -1,0 +1,32 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include<math.h>
+using namespace std;
+//--------------------
+//Prob 1 : Write a program that takes an integer, then a string, then a char from the user and prints them in the screen.
+int main() {
+    // Write C++ code here
+   int Size;
+   cout<<"Enter the Size ";
+   cin>>Size;
+   switch(Size)
+   {
+       case 29:
+       cout<<"The Size is Small";
+       break;
+       case 30:
+        cout<<"The Size is Medium";
+       break;
+       case 38:
+        cout<<"The Size is Large";
+       break;
+        case 42:
+        cout<<"The Size is Extra Large";
+       break;
+       default :
+        cout<<"Invalid Size";
+       break;
+   }
+    
+    return 0;
+}

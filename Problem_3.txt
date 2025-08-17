@@ -1,0 +1,34 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include<math.h>
+using namespace std;
+//--------------------
+//Prob 1 : Write a program that takes an integer, then a string, then a char from the user and prints them in the screen.
+int main() {
+    // Write C++ code here
+   int Mark;
+   cout<<"Enter the Mark ";
+   cin>>Mark;
+   if(Mark>=90)
+   {
+       cout<<"Grade A ";
+   }
+   else if(Mark>=80)
+   {
+       cout<<"Grade B";
+   }
+   else if(Mark>=60)
+   {
+       cout<<"Grade C ";
+   }
+     else if(Mark>=35)
+   {
+       cout<<"Grade D ";
+   }
+   else
+     {
+   cout<<"Fail";
+   }
+    
+    return 0;
+}
